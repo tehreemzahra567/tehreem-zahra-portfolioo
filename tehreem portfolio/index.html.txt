@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tehreem Zahra | Portfolio CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Tehreem Zahra</h1>
+    <h3>Computer Science Student (5th Semester)</h3>
+
+    <section>
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science student currently in my 5th semester.
+            I am passionate about software development, web technologies,
+            and learning new tools and technologies.
+        </p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <ul>
+            <li>Bachelor of Computer Science (In Progress)</li>
+            <li>5th Semester</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS</li>
+            <li>Java, C++</li>
+            <li>Python (Basic)</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <ul>
+            <li>Personal Portfolio Website</li>
+            <li>Student Management System</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>Email: your-email@gmail.com</p>
+        <p>GitHub: github.com/your-username</p>
+    </section>
+</div>
+
+</body>
+</html>
